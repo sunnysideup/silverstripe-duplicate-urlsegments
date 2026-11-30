@@ -1,4 +1,4 @@
-Here is what you can run:
+Here is what you can run (command line only for real runs):
 
- - `/dev/tasks/urlsegmentfixer` for testing and
- - `/dev/tasks/urlsegmentfixer?go=1` to update the URLSegment.
+ - `sake tasks:urlsegmentfixer` for testing and
+ - `sake tasks:urlsegmentfixer --go` to update the URLSegment.
