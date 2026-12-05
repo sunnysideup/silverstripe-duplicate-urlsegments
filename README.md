@@ -8,13 +8,12 @@
 [![Monthly Downloads](https://poser.pugx.org/sunnysideup/duplicate-urlsegments/d/monthly)](https://packagist.org/packages/sunnysideup/duplicate-urlsegments)
 
 
-## Documentation
+## TL;DR
 
+Here is what you can run (command line only for real runs):
 
-
- * [Developer Docs](docs/en/INDEX.md)
- * [User Guide](docs/en/userguide.md)
- * [API Docs](http://docs.ssmods.com/sunnysideup/duplicate-urlsegments/classes.xhtml)
+ - `sake tasks:urlsegmentfixer` for testing and
+ - `sake tasks:urlsegmentfixer --go` to update the URLSegment.
 
 
 ## Requirements
